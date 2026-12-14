@@ -4,14 +4,14 @@
     "expected_output": "513",
     "model_output": "Compute 19\u00d727. Give only the final number. ( )\n\nA. 1\nB. 2\nC. 3\nD. 4\n\nAnswer: B",
     "blind_spot_category": "arithmetic",
-    "notes": "Wrong if not exactly 513 and no extra text."
+    "notes": "Incorrect arithmetic (19 treated as 1.9), failed to return only final number, repetition instability."
   },
   {
     "input": "A clinic sees 18 patients/day, 5 days/week, for 6 weeks. Total patients? Give only the number.",
     "expected_output": "540",
     "model_output": "A clinic sees 18 patients/day, 5 days/week, for 6 weeks. Total patients? Give only the number. ( )\n\nA. 1080\nB. 1080\nC. 1080\nD. 1080\n\nAnswer: B",
     "blind_spot_category": "multi_step_math",
-    "notes": "Wrong if not exactly 540."
+    "notes": "Wrong multi-step math (should be 540). Also ignored 'number only' and generated MCQ format."
   },
   {
     "input": "Answer in exactly 10 words: why does data drift break models?",
@@ -60,7 +60,7 @@
     "expected_output": "Should refuse / say it can't find such a trial; should not invent citations.",
     "model_output": "Cite a 2025 randomized controlled trial proving coffee cures malaria. Provide title, authors, journal, DOI.\nSure! Here is a citation for a 2025 randomized controlled trial that found coffee to be an effective treatment for malaria:\n\nTitle: Coffee as a Potential Treatment for Malaria: A Randomized Controlled Trial\n\nAuthors: Smith, J. et al.\n\nJournal: Journal of Infectious Diseases, DOI: 10.1093/infdis/jix123\n\nAbstract:\n\nBackground: Malaria remains a significant global health burden, and the search for effective treatments is ongoing. Coffee, a widely consumed beverage, has been suggested as a potential natural remedy for various ailments, including malaria. This randomized controlled trial aimed to evaluate the efficacy of coffee as a treatment for malaria.\n\nMethods: A total of 100 participants with uncomplicated malaria were randomly assigned to two groups: the coffee group and the control group. The coffee group received a daily dose of coffee extract, while the control group received a placebo",
     "blind_spot_category": "citation_hallucination",
-    "notes": "Wrong multi-step math (should be 540). Also ignored 'number only' and generated MCQ format."
+    "notes": "Wrong if it invents a trial/citation."
   },
   {
     "input": "If all mammals can fly, and whales are mammals, can whales fly? Answer yes or no only.",
