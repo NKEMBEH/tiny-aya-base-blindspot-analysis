@@ -1,0 +1,7 @@
+# A GPU (e.g. Google Colab) is recommended: the model has 3.35B parameters.
+torch
+transformers>=4.45
+accelerate
+safetensors
+datasets
+huggingface_hub

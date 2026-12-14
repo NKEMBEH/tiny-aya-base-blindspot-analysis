@@ -60,7 +60,23 @@ To mitigate these blind spots, the model would benefit from:
 
 ---
 
+## How to run
+
+Open `tiny_aya_blindspot_analysis.ipynb` in Google Colab (a GPU runtime is recommended) or install the packages locally:
+
+```bash
+pip install -r requirements.txt
+```
+
+Pushing the dataset to Hugging Face needs a Hugging Face account and access token (`login()` asks for it).
+
+---
+
 ## Author
 
 Nkembeh Benjamin Mezindah  
 Douala, Cameroon
+
+## License
+
+[MIT](LICENSE)
